@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T18:10:46Z",
+ "updated": "2026-12-09T05:38:27Z",
  "items": [
+  {
+   "faith": "hindu",
+   "title": "Akhilesh Yadav Convoy Hit by Protests and Vandalism in Ayodhya",
+   "summary": "",
+   "source": "asianage.com",
+   "url": "https://www.asianage.com/nation/politics/akhilesh-yadavs-convoy-hit-by-protests-and-vandalism-in-ayodhya-2011991",
+   "ts": "2026-12-08T17:15:00Z"
+  },
   {
    "faith": "hindu",
    "title": "Prosecutors seek detention of suspect in fatal Taoyuan temple shooting",
@@ -80,14 +88,6 @@
    "source": "myspiritfm.com",
    "url": "https://www.myspiritfm.com/News?view=post&blogid=Catholic%2DNews&articleid=308497",
    "ts": "2026-12-04T02:30:00Z"
-  },
-  {
-   "faith": "jain",
-   "title": "Warren Buffett passes away | From Ajit Jain to Paytm investment : A look at the billionaire investor India connect",
-   "summary": "",
-   "source": "businesstoday.in",
-   "url": "https://www.businesstoday.in/latest/corporate/story/warren-buffett-passes-away-from-ajit-jain-to-paytm-investment-a-look-at-the-billionaire-investors-india-connect-570629-2026-12-02",
-   "ts": "2026-12-02T05:30:00Z"
   }
  ]
 }
