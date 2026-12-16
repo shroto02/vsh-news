@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-15T12:00:34Z",
+ "updated": "2026-12-16T17:05:35Z",
  "items": [
+  {
+   "faith": "hindu",
+   "title": "Suspect IDed in fatal shooting of Temple law student in Toronto",
+   "summary": "",
+   "source": "inquirer.com",
+   "url": "https://www.inquirer.com/crime/murder-toronto-bethea-temple-law-student-20261215.html",
+   "ts": "2026-12-16T05:30:00Z"
+  },
   {
    "faith": "sikh",
    "title": "Who authorised this demolition ?: Amarinder Singh slams BJP , Akali Dal silence over Gujarat Beadbi ; backs Akal Takht stand",
@@ -96,22 +104,6 @@
    "source": "cbc.ca",
    "url": "https://www.cbc.ca/news/politics/india-surveillance-100-canadians-sukh-dhaliwal-sikhs-for-justice-9.7454821",
    "ts": "2026-12-09T23:45:00Z"
-  },
-  {
-   "faith": "hindu",
-   "title": "Karthigai Deepam Controversy : Ram Madhav Slams Vijay Government for Ignoring Supreme Court Order",
-   "summary": "",
-   "source": "openthemagazine.com",
-   "url": "https://openthemagazine.com/politics/karthigai-deepam-row-ram-madhav-accuses-vijay-government-of-defying-supreme-court-order",
-   "ts": "2026-12-09T06:30:00Z"
-  },
-  {
-   "faith": "hindu",
-   "title": "Akhilesh Yadav Convoy Hit by Protests and Vandalism in Ayodhya",
-   "summary": "",
-   "source": "asianage.com",
-   "url": "https://www.asianage.com/nation/politics/akhilesh-yadavs-convoy-hit-by-protests-and-vandalism-in-ayodhya-2011991",
-   "ts": "2026-12-08T17:15:00Z"
   }
  ]
 }
