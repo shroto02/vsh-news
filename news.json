@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-01T23:31:00Z",
+ "updated": "2027-01-02T05:57:05Z",
  "items": [
+  {
+   "faith": "hindu",
+   "title": "Can you be Hindu by culture and worship Jesus Christ ?",
+   "summary": "",
+   "source": "christianpost.com",
+   "url": "https://www.christianpost.com/voice/can-you-be-hindu-by-culture-and-worship-jesus-christ.html",
+   "ts": "2027-01-02T05:15:00Z"
+  },
+  {
+   "faith": "hindu",
+   "title": "Devotees Flock Assam Temples to Seek Blessings for Peace and Prosperity in 2027",
+   "summary": "",
+   "source": "sentinelassam.com",
+   "url": "https://www.sentinelassam.com/cities/guwahati-city/devotees-flock-assam-temples-to-seek-blessings-for-peace-and-prosperity-in-2027",
+   "ts": "2027-01-02T03:45:00Z"
+  },
+  {
+   "faith": "sikh",
+   "title": "Assam Sikh Samaj Wishes Progress and Prosperity for 2027",
+   "summary": "",
+   "source": "sentinelassam.com",
+   "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-sikh-samaj-wishes-progress-and-prosperity-for-2027",
+   "ts": "2027-01-02T03:45:00Z"
+  },
   {
    "faith": "hindu",
    "title": "Vijay Antony offers prayers at Thiruparankundram Murugan Temple on New Year ; unveils first look of film Karnan Family",
@@ -250,22 +274,6 @@
    "ts": "2026-12-31T05:15:00Z"
   },
   {
-   "faith": "hindu",
-   "title": "Panchang Today , December 31 , 2026 : Krishna Ashtami under Hasta Nakshatra",
-   "summary": "",
-   "source": "hindustantimes.com",
-   "url": "https://www.hindustantimes.com/astrology/horoscope/panchang-today-december-31-2026-101798627681462.html",
-   "ts": "2026-12-30T23:30:00Z"
-  },
-  {
-   "faith": "hindu",
-   "title": "News - Why a Mysterious Figure on Moche Pottery Shifted from Warrior to Priestess",
-   "summary": "",
-   "source": "archaeology.org",
-   "url": "https://archaeology.org/news/2026/12/30/why-a-mysterious-figure-on-moche-pottery-shifted-from-warrior-to-priestess/",
-   "ts": "2026-12-30T22:15:00Z"
-  },
-  {
    "faith": "sikh",
    "title": "Sahibzadas play by Rajasthan government sparks row ; AAP accuses BJP of hurting Sikh sentiments",
    "summary": "",
@@ -440,14 +448,6 @@
    "source": "oneindia.com",
    "url": "https://www.oneindia.com/spotlight/once-a-mistake-again-and-again-a-mindset-cm-bhagwant-singh-mann-turns-up-heat-on-bjp-over-sikh-s-8303181.html",
    "ts": "2026-12-29T14:15:00Z"
-  },
-  {
-   "faith": "sikh",
-   "title": "Sikhs have been protectors of Sanatan : Bihar CM Samrat Chaudhary at Golden Temple",
-   "summary": "",
-   "source": "tribuneindia.com",
-   "url": "https://www.tribuneindia.com/news/amritsar/sikhs-have-been-protectors-of-sanatan-bihar-cm-samrat-chaudhary-at-golden-temple/",
-   "ts": "2026-12-29T09:30:00Z"
   },
   {
    "faith": "jain",
